@@ -1,0 +1,24 @@
+*{box-sizing:border-box;font-family:system-ui,Segoe UI,Roboto,Arial,sans-serif}
+html,body{margin:0;height:100%;background:#000;color:#fff}
+.screen{display:none;align-items:center;justify-content:center;flex-direction:column;gap:16px;min-height:100vh;padding:16px}
+.screen.active{display:flex}
+h1{font-size:42px;margin:0 0 12px}
+h2{margin:6px 0 4px}
+.btns{display:flex;flex-direction:column;gap:12px}
+button{padding:12px 18px;border:0;border-radius:10px;font-weight:700;background:#1e90ff;color:#fff}
+button:active{transform:scale(.98)}
+.picker{display:grid;grid-template-columns:repeat(3,minmax(90px,1fr));gap:14px;max-width:640px;width:100%}
+.card{background:#111;border:2px solid #333;border-radius:12px;padding:10px;text-align:center;cursor:pointer}
+.card img{width:96px;height:96px;image-rendering:pixelated}
+.card:hover{border-color:#1e90ff}
+.back{background:#444}
+.how{max-width:720px}
+#screen-game{position:relative}
+#game{width:100vw;height:100vh;background:#111 url('assets/fondo.png') repeat;display:block}
+#hud{position:absolute;top:10px;left:10px;display:flex;gap:16px;font-weight:700;background:rgba(0,0,0,.35);padding:6px 10px;border-radius:8px}
+.joy{position:absolute;width:140px;height:140px;border-radius:50%;border:2px solid #444;bottom:24px;opacity:.7;touch-action:none}
+#joystickL{left:24px}#joystickR{right:24px}
+.joy .knob{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:64px;height:64px;background:#1e90ff;border-radius:50%}
+.copyright{opacity:.7}
+.copyright.small{font-size:12px}
+@media (min-width:900px){ #game{height:90vh;width:auto} }

@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no" />
+  <title>Estrellas de Batalla</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
+  <link rel="apple-touch-icon" href="icon-192.png">
+  <meta name="theme-color" content="#000000">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="screen-start" class="screen active">
+    <h1>Estrellas de Batalla</h1>
+    <div class="btns">
+      <button id="btnPlay">Jugar</button>
+      <button id="btnChoose">Elegir Personaje</button>
+      <button id="btnHow">Instrucciones</button>
+      <button id="btnScore">Clasificación</button>
+    </div>
+    <p class="copyright">© 2025 Estrellas de Batalla – Todos los derechos reservados.</p>
+  </div>
+
+  <div id="screen-select" class="screen">
+    <h2>Elige tu héroe</h2>
+    <div class="picker">
+      <div class="card" data-id="arquero">
+        <img src="assets/arquero.png" alt="Arquero">
+        <span>Arquero</span>
+      </div>
+      <div class="card" data-id="guerrero">
+        <img src="assets/guerrero.png" alt="Guerrero">
+        <span>Guerrero</span>
+      </div>
+      <div class="card" data-id="mago">
+        <img src="assets/mago.png" alt="Mago">
+        <span>Mago</span>
+      </div>
+    </div>
+    <button class="back">Volver</button>
+  </div>
+
+  <div id="screen-how" class="screen">
+    <h2>Cómo jugar</h2>
+    <ul class="how">
+      <li>Mueve a tu héroe con el joystick izquierdo (táctil) o con WASD/Flechas en PC.</li>
+      <li>Apunta con el joystick derecho y dispara automáticamente cuando apuntas. En PC, apunta con el mouse y haz clic.</li>
+      <li>Elimina a todos los enemigos para pasar de ronda. Cada ronda es más difícil.</li>
+      <li>Si un enemigo te toca, pierdes. Se guardará tu mejor marca (Top 10) en este dispositivo.</li>
+    </ul>
+    <p class="copyright small">© 2025 Estrellas de Batalla – Todos los derechos reservados.</p>
+    <button class="back">Volver</button>
+  </div>
+
+  <div id="screen-score" class="screen">
+    <h2>Top 10 – Rondas</h2>
+    <ol id="scoreList"></ol>
+    <button class="back">Volver</button>
+  </div>
+
+  <div id="screen-game" class="screen">
+    <canvas id="game"></canvas>
+    <div id="hud">
+      <span id="lblRound">Ronda 1</span>
+      <span id="lblLeft">Enemigos: 0</span>
+    </div>
+    <div id="joystickL" class="joy"><div class="knob"></div></div>
+    <div id="joystickR" class="joy"><div class="knob"></div></div>
+  </div>
+
+  <div id="screen-over" class="screen">
+    <h2>¡Derrotado!</h2>
+    <p>Rondas superadas: <b id="overRounds">0</b></p>
+    <button id="btnRetry">Reintentar</button>
+    <button class="back">Menú</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
